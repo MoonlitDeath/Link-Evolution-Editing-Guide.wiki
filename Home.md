@@ -12,9 +12,11 @@ Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1x
 
 Next, take a copy of your YGO_2020 dat file, and the YGO_2020.toc files that are located where your exe is, and copy them and move them into a new folder where you will be working from.
 
-**KEEP A CLEAN UNEDITED/ORIGINAL BACKUP OF THESE IN CASE SOMETHING GOES WRONG LOL**
+**KEEP A CLEAN UNEDITED/ORIGINAL BACKUP OF THESE IN CASE SOMETHING GOES WRONG LOL** 
 
 Put both scripts there as well. Double click on the Yugi_Extract script and it should start unpacking the files. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. 
+
+Note, if you replace any images, make sure they are the same size/width as the original image. This isn't always needed, but is recommended to make sure it works, especially for things that have a dfymoo file attached with them such as in game avatars during duels, menu icons and others.
 
 When you are done and repack the files, it will create a new dat and toc file named 'test'. Take these and rename them so they are the exact same as your original dat and toc file (will be YGO_2020), then place them into the directory where your exe is, overwriting the originals or moving them elsewhere as a backup.
 
