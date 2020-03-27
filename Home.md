@@ -10,7 +10,13 @@ The first thing you will need is to install Python 3.8 [here](https://www.python
 
 Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1xmLZ5vjIye1sLvjMkikxCiMfJO), huge thanks to Maide from my Discord for helping create these scripts. 
 
-Next, take a copy of your YGO_2020 dat file, and the YGO_2020.toc files that are located where your exe is, and copy them and move them into a new folder where you will be working from. Put both scripts there as well. Double click on the Yugi_Extract script and it should start unpacking the files. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. 
+Next, take a copy of your YGO_2020 dat file, and the YGO_2020.toc files that are located where your exe is, and copy them and move them into a new folder where you will be working from.
+
+**KEEP A CLEAN UNEDITED/ORIGINAL BACKUP OF THESE IN CASE SOMETHING GOES WRONG LOL**
+
+Put both scripts there as well. Double click on the Yugi_Extract script and it should start unpacking the files. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. 
+
+When you are done and repack the files, it will create a new dat and toc file named 'test'. Take these and rename them so they are the exact same as your original dat and toc file (will be YGO_2020), then place them into the directory where your exe is, overwriting the originals or moving them elsewhere as a backup.
 
 
 
