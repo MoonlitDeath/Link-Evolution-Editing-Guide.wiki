@@ -26,7 +26,7 @@ Folders
 
 **2020.full.illust_a.jpg.zib**- has all the censored images for languages outside of Japan. My uncensored mod is [here](https://drive.google.com/file/d/1noLk0kM8sp9dExnA9LrC_9W8YAT2mhvq/view)
 
-**2020.full.illust_j.jpg.zib**- has all the art of the cards
+**2020.full.illust_j.jpg.zib**- has all the art of the cards. Card names and ID's [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Card-ID). Credit to emongev for these
 
 **arenas** the actual duel arenas you play on. You can edit these to have your own custom wallpaper style arenas
 
