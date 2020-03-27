@@ -48,7 +48,7 @@ Folders
 
 **Main** has some UI elements, but is mostly data for characters and duels and such
 
-**movies** The monster animation movies are here, its possible to edit and change these and replacing them with a empty text file, then renaming it seems to turn off the animations entirely. (thanks to Sophie-Bear for checking this). 
+**movies** The monster animation movies are here. Credit to Sophie Bear for testing these. It's possible to edit and change these by replacing them with a empty text file, then renaming it seems to turn off the animations entirely. If you want to edit or change the movies, you need to use RAD Video Tools to convert to Bink video format and have the movie you are editing in the same directory as RAD itself.
 
 **packs** these are all the images of the packs that appear in the shop
 
