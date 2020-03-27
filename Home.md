@@ -6,9 +6,9 @@ https://discord.gg/zWMKpRR
 
 
 
-The first thing you will need is to install Python 3.8 [here](https://www.python.org/downloads/release/python-380/). Make sure to add it to PATH on install as well. I personally use the 32 bit version, but you may get memory errors when using it, so use the 64 bit version if you can. Check the very bottom of this page if you get errors.
+The first thing you will need is to install Python 3.8 [here](https://www.python.org/downloads/release/python-380/). Make sure to add it to PATH on install as well. I personally use the 32 bit version, but you may get memory errors when using it, so use the 64 bit version if you can. Check [this](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-the-scripts) if you get memory errors or want to extract only certain things and not literally everything. 
 
-Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1xmLZ5vjIye1sLvjMkikxCiMfJO), huge thanks to Maide from my Discord for helping create these scripts. Check the bottom of the page if you want to unpack only certain things and not literally everything. 
+Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1xmLZ5vjIye1sLvjMkikxCiMfJO), huge thanks to Maide from my Discord for helping create these scripts. 
 
 Next, take a copy of your YGO_2020 dat file, and the YGO_2020.toc files that are located where your exe is, and copy them and move them into a new folder where you will be working from. Put both scripts there as well. Double click on the Yugi_Extract script and it should start unpacking the files. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. 
 
