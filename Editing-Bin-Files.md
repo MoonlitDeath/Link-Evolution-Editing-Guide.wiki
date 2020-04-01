@@ -1,4 +1,4 @@
-Here I will explain a bit on how to edit the different bin files in hex. I use HxD that you can find [here](https://mh-nexus.de/en/hxd/)but any hex editor will do. Eventually there might be some UI programs that pop up that will make it easier to edit these, but if you want to do it in hex in the meantime, will explain that a bit here. Most of these are located either in the 'bin' or 'main' folders when you unpack your YGO_2020.dat file.
+Here I will explain a bit on how to edit the different bin files in hex. I use HxD that you can find [here](https://mh-nexus.de/en/hxd/) but any hex editor will do. Eventually there might be some UI programs that pop up that will make it easier to edit these, but if you want to do it in hex in the meantime, will explain that a bit here. Most of these are located either in the 'bin' or 'main' folders when you unpack your YGO_2020.dat file.
 
 So far, there's some UI type programs for these-
 
