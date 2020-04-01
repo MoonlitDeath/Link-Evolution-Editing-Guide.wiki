@@ -12,6 +12,7 @@ https://github.com/nzxth2/YGO_LOTD_LE_CharData_Editor/releases
 
 https://github.com/nzxth2/YGO_LOTD_LE_DuelData_Editor/releases
 
+Credit to nzxth2 for creating both of these. 
 
 
 **Decks**- Decks are basically laid out with some kinda header/unknown value, then most decks should look like this-
