@@ -19,7 +19,7 @@ Download the [DeckData Editor from my repo](https://github.com/nzxth2/YGO_LOTD_L
 You can either choose an existing deck to modify, or create a new deck by pressing `EDIT > Add Deck Slot` in the top menu bar. Either way, here are some explanations for the fields that you can edit: 
 - Series ID: to what Series this deck belongs to. Not sure what the point of this is, I would set this to the same value as the owner's Series ID
 - Signature Card ID: Signature Card for this deck [(list of all card IDs)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Card-ID)
-- Character ID: ID of the character that owns this deck. Refer to the end of [the chardata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Decks,-Characters-and-Duels:-The-Full-Guidee#editing-characters---chardata_ebin) for more info
+- Character ID: ID of the character that owns this deck. Refer to the end of [the chardata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Decks,-Characters-and-Duels:-The-Full-Guide#editing-characters---chardata_ebin) for more info
 - ID String: very important ID string, as this determines how you have to name your .ydc deck files in decks.zib/ (further information below)
 - Name: the actual name of the deck  
 
