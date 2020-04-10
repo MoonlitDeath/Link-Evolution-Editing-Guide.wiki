@@ -2,11 +2,11 @@
 nzxth2 here, welcome to the full guide for creating custom content in Link Evolution. At the end of this guide you will have hopefully learned how to create your own "DLC". I assume here that you know how to unpack and repack the game files. If not, check out the guide on the [home page](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki). The bit about always creating backups is relevant here too!  
 
 The game stores most of its editable data in the following binary files:  
-- main/chardata_E.bin (list of all characters)
-- main/deckdata_E.bin (list of all decks)
-- main/dueldata_E.bin (all story duels)
-- main/packdefdata_E.bin (list of all packs)
-- main/scriptdata_E.bin (all story scripts)  
+- [main/chardata_E.bin (list of all characters)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-characters---chardata_ebin)
+- [main/deckdata_E.bin (list of all decks)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-decks---deckdata_ebin)
+- [main/dueldata_E.bin (all story duels)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-duels---dueldata_ebin)
+- [main/packdefdata_E.bin (list of all packs)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-packs--packdefdata_ebin)
+- [main/scriptdata_E.bin (all story scripts)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-story-scripts---scriptdata_ebin)  
 
 (Assuming you want to edit the english content of the game, otherwise go for the respective _F, _G, _I, _J, _S files)  
 Note that not all of these files are self-sufficient. For example, deckdata_E.bin really only lists all decks and defines some of their values, like the deck name. The actual decks that are referenced here can be found in main/decks.zib . Same goes for packdefdata_E.bin, the actual packs can be found in main/packs.zib .  
@@ -61,14 +61,14 @@ You can either choose an existing duel to modify, or create a new duel by pressi
 - Left/Right Char ID: the ID numbers of the characters that will duel. Refer to the end of [the chardata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-characters---chardata_ebin) for more info
 - Left/Right Char Deck ID: the ID numbers of the decks that the characters will use in the duel. Refer to the end of [the deckdata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-decks---deckdata_ebin) for more info  
 - Arena ID: the ID of the arena/field that the duel will take place on [(list of IDs)](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Arena-ID)
-- Reward Pack ID: the ID of the pack that is unlocked as a reward (?). Refer to the end of the packdefdata_E.bin section for more info
+- Reward Pack ID: the ID of the pack that is unlocked as a reward (?). Refer to the end of [the packdefdata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-packs--packdefdata_ebin) for more info
 - Duel ID name: not important unless you want to add a story script to the duel, refer to the end of [the scriptdata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Duels,-Characters-and-Decks---The-Full-Guide#editing-story-scripts---scriptdata_ebin) in that case  
 - Left/Right Char Alt ID: some characters have alternate versions, which you can control with this additional ID string. For example, if you check the character images at busts.zib/, yusei has two images: yuseifudo_neutral.png and yuseifudo_`notatoo`_neutral.png . So notatoo is the additional Alt ID string that discerns the two versions 
 - Duel name: the name that shows up for the duel in the story mode  
 
 When you are done with your modifications, save your file by pressing `FILE > Save` in the top menu bar. Overwrite the original file, but make sure you made a backup first.  
 
-## Editing packs- packdefdata_E.bin
+## Editing packs - packdefdata_E.bin
 Download the [PackDefData Editor from my repo](https://github.com/nzxth2/YGO_LOTD_LE_PackDefData_Editor/releases). Open the packdefdata_E.bin file by pressing `FILE > Open` in the top menu bar. The editor should show you something like this:  
 
 ![Screenshot](https://i.imgur.com/4zNDpVg.png)  
