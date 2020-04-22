@@ -14,3 +14,9 @@ Original post [Here](https://www.reddit.com/r/YGOLegacyOfTheDuelist/comments/fpt
 Download link- https://drive.google.com/open?id=1eJQcmF8NOUhXNonkJK1cQ0E_Qr3TnLDo
 
 Original post [Here](https://www.reddit.com/r/YGOLegacyOfTheDuelist/comments/frnr5m/pc_link_evolution_no_animations_mod/)
+
+
+
+**No Pausing Fix** This stops the game from pausing whenever you tab out/not focused.
+
+Download link- https://drive.google.com/open?id=15v8UPEFu-ku_CsDt1x-SXABQh2xg0SSu
