@@ -21,6 +21,8 @@ Note, if you replace any images, make sure they are the same size/width as the o
 When you are done and repack the files, it will create a new dat and toc file named 'test'. Take these and rename them so they are the exact same as your original dat and toc file (will be YGO_2020), then place them into the directory where your exe is, overwriting the originals or moving them elsewhere as a backup.
 
 
+**Note** If you have any issues repacking or the file size is like 300mb or so, that means the repacker got stuck somewhere and it's usually the card images. If this happens, delete both the 2020.full.illust_a.jpg.zib and 2020.full.illust_j.jpg.zib folders and leave them out entirely when repacking. If you edited those files and changed the artwork of any cards, then leave just those folders in there. You may have to repack things twice that way (doing it without the card artwork, then doing it again with only the card artworks if you edited them), but doing it this way should fix that error. 
+
 
 Folders
 
