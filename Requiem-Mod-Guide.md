@@ -5,6 +5,8 @@ As always, if you need help directly, have questions or anything else, my Discor
 https://discord.gg/zWMKpRR
 
 
+
+
 **Features of the mod**-
 -Updated the banlist to the newest one, available [Here](https://www.yugioh-card.com/en/limited/)
 I'm sure they will update that soon so I have to fix the damn thing again.
@@ -36,6 +38,14 @@ I'm sure they will update that soon so I have to fix the damn thing again.
 Note- The mod works best on a new file honestly as there's some story duels that may get marked as already completed and ones you did complete may move down the list a bit due to how the save file works, but you can just play these again (including the reverse duels) to unlock the decks and characters from the new duels and if anything is locked, you need to play the duel above it to unlock it.
 
 Double Note- While I gave the AI a bunch of cards and decks that it doesn't use normally, that doesn't mean it can pull off all the combos that a regular person would be able to do. 
+
+
+Credits-
+Maide for helping with the script unpacker/repacker
+nzxth2 for creating the various editors that made things way easier to edit things
+Albcat for helping with some of the chars image
+Art on card packs from Alanmac95, used with his permission
+Also thanks to Yami and Bright Drive for a couple of the character images
 
 ***
 **First**-
