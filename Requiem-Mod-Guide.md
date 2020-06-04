@@ -1,4 +1,6 @@
-Hello, Death here, and on this page I will write a detailed guide to my Requiem mod. At the very least please read the first section, then in the second section, I will write a bit about deck and character choices.
+Hello, Death here, and on this page I will write a detailed guide to my Requiem mod which you can find [here](https://drive.google.com/file/d/1TLJnwytvualO1XcwTEtGPeLW9TZfR3Xd/view?usp=sharing) and the mod with monster animations [here](https://drive.google.com/file/d/1sZjB7n4ebH_gQS3F3SOyCx7LuGpoovD4/view?usp=sharing) 
+
+At the very least please read the first section, then in the second section, I will write a bit about deck and character choices.
 
 As always, if you need help directly, have questions or anything else, my Discord is by far the easiest place to reach me as I rarely check other places like Reddit and Moddb because I forget they exist at times to be honest lol, my Discord is here-
 
