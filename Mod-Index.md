@@ -2,7 +2,9 @@ I'll list mod releases here for an easy place to find them all over time. If you
 
 My mods-
 
-Requiem mod, ver 1.1- 
+**Requiem mod**, ver 1.1- https://drive.google.com/file/d/1ljnyjwq85tRhcu3369JNQ8evB0GXaSOO/view?usp=sharing
+
+1.1 with no monster animations- https://drive.google.com/file/d/1T7H8rvxLKSBzBeVUWSHNejk2tYRZNDxT/view?usp=sharing
 
 **Original Japanese/Uncensored Art**- This replaces the 1012 cards that get replaced when switching to a different language besides Japanese.  
 
