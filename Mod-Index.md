@@ -2,6 +2,8 @@ I'll list mod releases here for an easy place to find them all over time. If you
 
 My mods-
 
+Requiem mod, ver 1.1- 
+
 **Original Japanese/Uncensored Art**- This replaces the 1012 cards that get replaced when switching to a different language besides Japanese.  
 
 Download link- https://drive.google.com/open?id=1noLk0kM8sp9dExnA9LrC_9W8YAT2mhvq
