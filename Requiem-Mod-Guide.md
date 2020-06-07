@@ -519,3 +519,5 @@ https://ygoprodeck.com/aquaactress/
 
 Tori
 https://ygoprodeck.com/naturia-2/
+
+Dartz had his story deck reworked in 1.1, I used the deck here- https://ygoprodeck.com/dartz-tcg/
