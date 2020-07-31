@@ -45,9 +45,7 @@ Double Note- While I gave the AI a bunch of cards and decks that it doesn't use 
 Credits-
 Maide for helping with the script unpacker/repacker
 nzxth2 for creating the various editors that made things way easier to edit things
-Albcat for helping with some of the chars image
 Art on card packs from Alanmac95, used with his permission
-Also thanks to Yami and Bright Drive for a couple of the character images
 
 ***
 **First**-
