@@ -99,7 +99,7 @@ This is a bit complicated, but to copy my description from my Discord post, you 
 How many duels or characters or other stuff can I add to the game?
 
 **Answer**- 
-Duels is 40. Characters total seem to be between 234-240, duelist challenges seem to max at whatever the character limit is. I did not reach the deck limit thankfully, and I assume there's also a limit in there somewhere for story scenes but haven't seen it either yet. 
+Duels is 40. Characters total seem to be between 234-240, duelist challenges seem to max at whatever the character limit is, 235 works, but I didn't check higher than that, they stop showing up before 240 though. For adding new decks, the limit is around 700 total decks, as decks in the 690's show up, but not able to read beyond a couple over 700 or so. 
 
 **Question**-
 Can I change the music or sound effects?
