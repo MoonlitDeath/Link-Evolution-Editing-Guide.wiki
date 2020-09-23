@@ -53,6 +53,10 @@ So when you edit chars.png and put an additional avatar in there, you have to te
 
 Okay, we have now modified chardata_E.bin and maybe even added new images for our character. Now we are done, right? If you only modified an existing character, then yes. Else, not quite. Our new character now exists in the game, but isn't really used. Usually you want to see your character in a duel. This is where we take note of the character ID number and head to [the dueldata_E.bin section](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-Custom-Decks,-Characters-and-Duels:-The-Full-Guide#editing-duels---dueldata_ebin). This is the ID that we fill into the Left/Right Char ID field.  
 
+
+Skulled made a character editing video here- https://youtu.be/CvpQdSjIFvk
+
+
 ## Editing duels - dueldata_E.bin
 Download the [DuelData Editor from my repo](https://github.com/nzxth2/YGO_LOTD_LE_DuelData_Editor/releases). Open the dueldata_E.bin file by pressing `FILE > Open` in the top menu bar. The editor should show you something like this:  
 
