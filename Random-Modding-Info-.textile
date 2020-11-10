@@ -1,0 +1,36 @@
+While none of these really deserve their own page, I will write some various things here you can do in your game to customize it a bit more. 
+
+
+*1.)* Getting rid of the pause screen when the game is not focused.
+If you're using an exe that I uploaded in my mod or other places, then this is already done, but if you want to try it yourself, then open the exe in hex and look for and change these numbers- 
+
+8B 05 02 BC AE 02 A8 02 74 09 83 E0 FD
+
+change that to-
+
+8B 05 02 BC AE 02 A8 02 EB 09 83 E0 FD
+
+2nd edit, search again for this-
+
+8B 05 32 B6 AE 02 A8 02 75 09 83 C8 02
+
+and change it to-
+
+8B 05 32 B6 AE 02 A8 02 EB 09 83 C8 02
+
+That should change and get rid of the pause menu only when the game is not focused, and you can still pause normally. 
+
+
+*2.)* Changing the starting LP-
+Once again open the exe in hex and go to offset 768AE8 or search for C7 05 84 3C 52 00 40 1F 00 00 48 89 05 6D, there should only be one result. That 40 1F is equal to 8000 in hex, that is the starting LP for both players. So you can change that number to something else to give yourself a different starting LP. Say I wanted to change that to 10,000? It would go from-
+
+C7 05 84 3C 52 00 40 1F 00 00 48 89 05 6D
+to
+C7 05 84 3C 52 00 10 27 00 00 48 89 05 6D
+
+
+*3.)* Adding in new animations- 
+This is actually pretty easy, what you need to do is create or find a video for a monster you want to use (can't use them on spell or trap cards I don't think, even though that would be amusing), then download Rad Video Tools that you can find "here":http://www.radgametools.com/bnkdown.htm 
+
+Once you install that, you can convert videos to the .bik format the game uses. I did have to use the 64 bit version to get all the options to appear, but you can just select your video there, select the "Bink it" option at the bottom and it brings up a new converter menu. You can set some different stuff here or just use the Bink button on the right side and it will convert your video. It's possible to select multiple videos and have it run them in a batch to convert all of them for you as well. 
+
