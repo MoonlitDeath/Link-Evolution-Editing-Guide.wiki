@@ -1,5 +1,9 @@
 Welcome to the Link-Evolution-Editing-Guide wiki!
 
+_Note-The user named Rooxon is a dirty thief that steals other people's mods, so if you are making a mod, make sure to keep an eye on that one._
+
+The tools found on these pages are free for anyone to use to create their own mods, but if you are making a mod using any of my Requiem files, please ask me first for permission. It's fine to customize it for your own game, I just don't want people uploading my entire mod as their own work without changing anything major. 
+
 So here I will give a basic guide on how to edit the different files in Link Evolution. It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. As always if you need help directly the best place to ask or talk about it is in my discord here- 
 
 https://discord.gg/zWMKpRR
