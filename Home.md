@@ -1,6 +1,6 @@
 Welcome to the Link-Evolution-Editing-Guide wiki!
 
-_Note-The user named Rooxon is a dirty thief that steals other people's mods, so if you are making a mod, make sure to keep an eye on that one._
+_Note-The user named Rooxon is a dirty thief that steals other people's mods and pretends they are his own, so if you are making a mod, make sure to keep an eye on that one._
 
 The tools found on these pages are free for anyone to use to create their own mods, but if you are making a mod using any of my Requiem files, please ask me first for permission. It's fine to customize it for your own game, I just don't want people uploading my entire mod as their own work without changing anything major. 
 
