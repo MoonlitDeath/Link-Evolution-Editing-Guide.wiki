@@ -1,8 +1,6 @@
 Welcome to the Link-Evolution-Editing-Guide wiki!
 
-_Note-The user named Rooxon is a dirty thief that steals other people's mods and pretends they are his own, so if you are making a mod, make sure to keep an eye on that one._
-
-The tools found on these pages are free for anyone to use to create their own mods, but if you are making a mod using any of my Requiem files, please ask me first for permission. It's fine to customize it for your own game, I just don't want people uploading my entire mod as their own work without changing anything major. 
+The tools found on these pages are free for anyone to use to create their own mods, but if you are making a mod using any of my Requiem files, please ask me first for permission. It's fine to customize it for your own game, I just don't want people uploading my entire mod as their own work without changing anything major but simple art edits like one person did. 
 
 So here I will give a basic guide on how to edit the different files in Link Evolution. It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. As always if you need help directly the best place to ask or talk about it is in my discord here- 
 
@@ -12,13 +10,13 @@ https://discord.gg/zWMKpRR
 
 The first thing you will need is to install Python 3.8 [here](https://www.python.org/downloads/release/python-380/). Make sure to add it to PATH on install as well. I personally use the 32 bit version, but you may get memory errors when using it, so use the 64 bit version if you can. Check [this](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-the-scripts) if you get memory errors or want to extract only certain things and not literally everything. 
 
-Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1xmLZ5vjIye1sLvjMkikxCiMfJO), huge thanks to Maide from my Discord for helping create these scripts. 
+Next, download my python script [here](https://drive.google.com/open?id=1Qc1og1xmLZ5vjIye1sLvjMkikxCiMfJO), thanks to Maide from my Discord for helping create these scripts. 
 
 Next, take a copy of your YGO_2020 dat file, and the YGO_2020.toc files that are located where your exe is, and copy them and move them into a new folder where you will be working from.
 
 **KEEP A CLEAN UNEDITED/ORIGINAL BACKUP OF THESE IN CASE SOMETHING GOES WRONG LOL** 
 
-Put both scripts into your new working folder as well. Double click on the Yugi_Extract script and it should start unpacking the files. You can also open it directly from a cmd window by dragging it to the window and pressing Enter. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. 
+Put both scripts into your new working folder as well. Double click on the Yugi_Extract script and it should start unpacking the files. You can also open it directly from a cmd window by dragging it to the window and pressing Enter. Wait until it finishes and the window closes, then you should have a full YGO_2020 folder with all the unpacked files. You can find tools to help edit characters, decks, cards, story scenes, packs and other things on other pages of this guide. 
 
 Note, if you replace any images, make sure they are the same size/width as the original image. This isn't always needed, but is recommended to make sure it works, especially for things that have a dfymoo file attached with them such as in game avatars during duels, menu icons and others.
 
