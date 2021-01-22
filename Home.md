@@ -1,8 +1,6 @@
 Welcome to the Link-Evolution-Editing-Guide wiki!
 
-The tools found on these pages are free for anyone to use to create their own mods, but if you are making a mod using any of my Requiem files, please ask me first for permission. It's fine to customize it for your own game, I just don't want people uploading my entire mod as their own work without changing anything major but simple art edits like one person did. 
-
-So here I will give a basic guide on how to edit the different files in Link Evolution. It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. As always if you need help directly the best place to ask or talk about it is in my discord here- 
+So here I will give a basic guide on how to edit the different files in Link Evolution. It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. You can find a full list of of the files and folders on this page [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List) and also a directory of pages and what they are for at the bottom of this page. As always if you need help directly the best place to ask or talk about it is in my discord here- 
 
 https://discord.gg/zWMKpRR
 
@@ -26,42 +24,30 @@ When you are done and repack the files, it will create a new dat and toc file na
 **Note** If you have any issues repacking or the file size is like 300mb or so, that means the repacker got stuck somewhere and it's usually the card images. If this happens, delete both the 2020.full.illust_a.jpg.zib and 2020.full.illust_j.jpg.zib folders and leave them out entirely when repacking. If you edited those files and changed the artwork of any cards, then leave just those folders in there. You may have to repack things twice that way (doing it without the card artwork, then doing it again with only the card artworks if you edited them), but doing it this way should fix that error. 
 
 
-Folders
+Other wiki pages on this guide-
 
-**2020.full.illust_a.jpg.zib**- has all the censored images for languages outside of Japan. My uncensored mod is [here](https://drive.google.com/file/d/1noLk0kM8sp9dExnA9LrC_9W8YAT2mhvq/view)
+[Card ID](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Card-ID)- Contains all the card ID's and list of every card in the game. 
 
-**2020.full.illust_j.jpg.zib**- has all the art of the cards. Card names and ID's [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Card-ID). Credit to emongev for these
+[Changing Art](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Changing-Art)- Quick guide to changing art of either characters or card art.
 
-**arenas** the actual duel arenas you play on. You can edit these to have your own custom wallpaper style arenas
+[Character/Arena ID](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Character-&-Arena-ID)- List of all ID's of both for modding purposes.
 
-**bin** this has a lot of different files in there that could be hex edited, such as card descriptions and the actual banlist the game uses. Will write more about these files in another update.
+[Creating a New Character](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-A-New-Character--Full-Guide)-Full guide of how to add a completely new character into the game. 
 
-**busts.zib** has the image of the characters that appear on the deck you set and other places
+[Banlist](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Creating-or-Editing-a-New-Banlist)- Guide on how to edit, remove or customize the in game banlist. 
 
-**card** these are your actual card sleeves
+[Editing Bin Files](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-Bin-Files)- Quick guide with links to the tools needed on how to edit characters, decks, card packs and story scenes.
 
-**decks.zib** these are all the decks in the game. I'll update this next time possibly, but it is possible to hex edit any AI deck to give them different cards
+[Music](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-Music)-Basic guide on editing music. 
 
-**duel** these are various images and stuff you see inside a duel
+[TOC file](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-the-.toc-File)-Info on how to edit the YGO_2020.toc file. If you add any new files into the game, you will have to edit this and put the new names in there so the repacker can read them. Any files that are inside zib folders will be packed automatically and don't need to be listed in the toc.
 
-**font** different fonts the game uses
+[Scripts](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-the-scripts)- It is possible to edit the python scripts so they don't have to unpack/repack literally everything each time, as you can change them to pack only certain parts that you edited without having to wait for everything to be repacked each time you need to test something.
 
-**font.bin** even more fonts
+[File List Breakdown](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List)-This is a fairly extensive breakdown of all the files that will be unpacked and what each of them do.
 
-**Generated Soundbanks** The music and sound effects in game are here
+[FAQ](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Frequently-Asked-Questions)-Some frequently asked questions, both about the game or gameplay itself and about modding in general of what is possible or not. 
 
-**Main** has some UI elements, but is mostly data for characters and duels and such
+[Mod Index](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Mod-Index)-some links to actual mods created for the game using these guides/wiki.
 
-**movies** The monster animation movies are here. Credit to Sophie Bear for testing these. It's possible to edit and change these by replacing them with a empty text file, then renaming it seems to turn off the animations entirely. If you want to edit or change the movies, you need to use RAD Video Tools to convert to Bink video format and have the movie you are editing in the same directory as RAD itself.
-
-**packs** these are all the images of the packs that appear in the shop
-
-**packs.zib** This is the actual data for what is inside the packs and listed card ID's. Editing this usually ended badly lol, but needs testing.
-
-**pdeffects** different special effects that play during duels and maybe other places
-
-**pdui** this is mainly different images and other things that appear in menus, in duels, etc
-
- **strings** This seem to be some different text that appears in menus or other places
-
-**title** different monster images that appear on the main screen. 
+[Misc.](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Random-Modding-Info)- Some random info here such as how to change starting LP, adding new monster animation videos, and changing the cards you start the game with. 
