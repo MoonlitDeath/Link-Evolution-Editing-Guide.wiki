@@ -111,8 +111,7 @@ Yep, you can change those by using a program called Wwise. You need to basically
 Can I edit monster animations or add more?
 
 **Answer**-
-Yes and no. You can edit the existing animations to be whatever you want, but they are set/locked to the monster by ID. It might be possible to add ones in, but would need more testing. You can edit the files in a program called RAD Video Tools.
-
+Yes, you can find out how to add these on the random modding info page on this wiki. 
 
 **Question**-
 Can I change arena/duel backgrounds or card sleeves?
