@@ -56,3 +56,38 @@ Now all you have to do is recompress the game files, put them in your game folde
 Last Note:
 It seems that for unknown reasons the tool doesn't work for some people, in which case you'd have to download and use Wwise. So far it hasn't been determined what causes this issue, according to the tool's creator just installing Wwise on your system and then running the tool might help, and that it's important to preserve the folder structure. Otherwise your last option would be using Wwise itself to convert the files according to one of the other guides on the topic that are available online.
 You could also attempt the method described in the thread here (https://residentevilmodding.boards.net/thread/11099/automated-wav-wem-conversion)
+
+
+
+
+
+*Death note*-
+If the above method didn't work or you want to try a different way, the wav2wem program made by ubergeek can be found "here":https://drive.google.com/file/d/1Uh1yK-YKvzn8Mpav1xrseG783LXi82S3/view?usp=sharing
+
+If you need to listen to the game's .wem files, you can listen to them by using the program called Foobar2000 and can download that here- https://www.foobar2000.org/
+After that use the vgmstream extension found here- https://github.com/vgmstream/vgmstream/releases
+
+Download the "foo_input_vgmstream.fb2k-component" on that page and place it in your components folder where you installed foobar, and double click that file and it should open foobar. After that, it should bring up a window, click Apply on that and it should add that to foobar, allowing you to listen to .wem formats. 
+
+
+Once you have a music track you want to put into the game in .wav format, place them in the wav2wem "In" folder, and rename it (for some reason the out folder will be empty if the file has names that are too long, so if you make them shorter, even 3 letters or less, then it should work). Once you have the new files in the Out folder and in .wem format, you can just rename them and place them in the games GeneratedSoundbanks folder, replacing the originals.
+
+Music list-
+23736159  Music_UI_01	
+55553408  duel_2_y (not used?)
+106579929 mus_vrains
+189058116 duel_1_r (not used?)
+259128839 system_result
+264482328 mus_tutorial
+285093068 mus_duel_04_48k
+286948245 mus_duel_04 (Same as above just longer)
+394759100 mus_vs01
+433205816 mus_results (not used?)
+543109075 duel_2_r (not used?)
+579596695 mus_arc-v (not used?)
+597686581 duel_1_y (not used?)
+700949252 mus_duel_01
+720285706 system_deck (not used?)
+807692082 mus_title
+923289688 mus_NG_duel
+959055590 Music_Battle_Low
