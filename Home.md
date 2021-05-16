@@ -1,6 +1,8 @@
 Welcome to the Link-Evolution-Editing-Guide wiki!
 
-So here I will give a basic guide on how to edit the different files in Link Evolution. It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. You can find a full list of of the files and folders on this page [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List) and also a directory of pages and what they are for at the bottom of this page. As always if you need help directly the best place to ask or talk about it is in my discord here- 
+So here I will give a basic guide on how to edit the different files in Link Evolution. Keep in mind that this is written ONLY for Link Evolution. While the files between both games are laid out almost identically, the python scripts posted here to unpack/repack the files as well as some of the tools listed won't work 100% on the first game. You can check the bottom of this page for a link to the tools for the original Legacy as well as the various tools talked about here as well (they are also listed on each page for them as well).
+
+It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. You can find a full list of of the files and folders on this page [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List) and also a directory of pages and what they are for at the bottom of this page. As always if you need help directly the best place to ask or talk about it is in my discord here- 
 
 https://discord.gg/zWMKpRR
 
@@ -51,3 +53,16 @@ Other wiki pages on this guide-
 [Mod Index](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Mod-Index)-some links to actual mods created for the game using these guides/wiki.
 
 [Misc.](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Random-Modding-Info)- Some random info here such as how to change starting LP, adding new monster animation videos, and changing the cards you start the game with. 
+
+-----------------------------------------------------------------------------------------------------
+Some useful links to other people's work-
+
+
+https://github.com/nzxth2?tab=repositories 
+Various tools to edit data like characters, decks, packs, etc. You can find info on how to change these on the different wiki pages here. 
+
+https://github.com/pixeltris/Lotd
+Duel starter program created by Pixeltris to enable Tag and Rush duels as well as some other things.
+
+https://github.com/Arefu/Wolf
+Johnathon's tools to unpack the original Legacy's files. You can find info about doing so on his wiki pages.
