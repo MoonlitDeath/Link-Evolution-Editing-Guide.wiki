@@ -59,7 +59,7 @@ Some useful links to other people's work-
 
 
 https://github.com/nzxth2?tab=repositories 
-Various tools to edit data like characters, decks, packs, etc. You can find info on how to change these on the different wiki pages here. 
+Various tools created by nzxth2 to edit data like characters, decks, packs, etc. You can find info on how to change these on the different wiki pages here. 
 
 https://github.com/pixeltris/Lotd
 Duel starter program created by Pixeltris to enable Tag and Rush duels as well as some other things.
