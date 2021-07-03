@@ -1,15 +1,181 @@
-Hello, Death here, and on this page I will write a detailed guide to my Requiem mod which you can find [here](https://drive.google.com/file/d/1ljnyjwq85tRhcu3369JNQ8evB0GXaSOO/view?usp=sharing) and the mod with monster animations [here](https://drive.google.com/file/d/1T7H8rvxLKSBzBeVUWSHNejk2tYRZNDxT/view?usp=sharing) 
+Hello, Death here, and on this page I will write a detailed guide to my Requiem mod which you can find here- 
 
-At the very least please read the first section, then in the second section, I will write a bit about deck and character choices.
+2.1 Final- https://drive.google.com/file/d/1v4LI9T6ONa8oFHggagO2eVDpfklHNuYb/view?usp=sharing
+2.1 (no monster animations)- https://drive.google.com/file/d/17Gj9m47caYcWJIIT0xNkl6scnKxoY4_Q/view?usp=sharing
 
 As always, if you need help directly, have questions or anything else, my Discord is by far the easiest place to reach me as I rarely check other places like Reddit and Moddb because I forget they exist at times to be honest lol, my Discord is here-
 
 https://discord.gg/zWMKpRR
 
+This page has turned into more of a mess and is just a list of notes for my mod only as a reference page, but I feel bad for anyone that has to read it lol. I will post the various changelogs here so they can all be in the same place. 
+
+**2.1 Changelog**
+
+Changed the following cards with new alternate art-
+Ash Blossom & Joyous Spring
+Chaos Dragon Levianeer
+Decode Talker
+Destiny HERO – Plasma
+Familiar-Possessed – Lyna
+Ghost Belle & Haunted Mansion
+Ghost Ogre & Snow Rabbit
+Ghost Reaper & Winter Cherries
+Gouki The Great Ogre
+I:P Masquerena
+Familiar-Possessed – Lyna
+Red-Eyes B. Dragon
+Salamangreat Heatleo
+Sky Striker Ace - Kagari
+Tour Guide From the Underworld
 
 
+Replaced/updated sprites of Society of Light Alexis, Paradox Brothers, Aigami, Sarina, Fonda and Yami Marik
+Yami Marik is now wearing pants! (thanks to GreatOldGame for pointing out this fact that they were missing from the base game for some ungodly reason)
+Added new characters- Rebecca Hawkins (replacing Dark Magician Girl), Abidos and Don Zaloog (the 2 Shadow Riders missing from the base game)
+Changed the Jaden vs Fonda and Jaden vs Sarina duels and combined into one duel to free up space for the Shadow Rider duel
+Moved Anubis to DM to duel against Sera as a way to keep both in the game and in DM, and moved Rebecca into Sera's spot to duel Tristan. 
+Paradox moved into 5D's now to duel with the Tag Force mc, who uses a deck based on the three protagonists from the Bonds Beyond Time movie
+Fixed the deck name of Sarina and Grandpa
+Fixed the default base game's Arc-V structure deck that was mispelled(can't unlock it normally since it's the deck from the tutorial)
+Slightly buffed Mokuba's story deck (It's still intentionally bad, but a little better)
+Changed the music. The game has very limited spots for music, so I tried to get one track from some of the older games including-
+Forbidden Memories, Duelist of the Roses, Stardust Accelerator, Zexal World Duel Carnival, Tag Force 2/3/6/Special, Capsule Monster Colosseum, Reverse of Arcadia, and Yugi Power of Chaos
 
-**Features of the mod**-
+Added monster animations from Duel Links for these monsters-
+Armed Dragon LV7
+Barrel Dragon
+Black Luster Soldier
+Blue-Eyes Alternative White Dragon
+Blue-Eyes Ultimate Dragon
+Elemental HERO Divine Neos
+Embodiment of Apophis
+Fairy Cheer Girl
+Galaxy-Eyes Photon Dragon
+Gandora the Dragon of Destruction
+Gate Guardian
+Harpie Lady Sisters
+Indiora Doom Volt the Cubic Emperor
+Insect Queen
+Jinzo
+Lava Golem
+Masked Beast Des Gardius
+Number 32: Shark Drake
+Number C39: Utopia Ray
+Obelisk the Tormentor
+Orgoth the Relentless
+Pumpking the King of Ghosts
+Silent Magician LV8
+Slifer the Sky Dragon
+Super Vehicroid Jumbo Drill
+T.G. Halberd Cannon
+The Legendary Fisherman
+The Winged Dragon of Ra
+Tin Archduke
+Vampire Lord
+Yubel
+
+animations that replaced the tag force ones from previous updates-
+Ancient Fairy Dragon
+Ancient Gear Golem
+Black-Winged Dragon
+Blue Eyes White Dragon 
+Cyber Blader
+Cyber End Dragon 
+Destiny HERO – Plasma
+Elemental HERO Flame Wingman
+Goyo Guardian
+Hamon, Lord of Striking Thunder
+Ojama King
+Junk Warrior
+Power Tool Dragon
+Rainbow Dragon
+Raviel, Lord of Phantasms
+Red Dragon Archfiend
+Ultimate Tyranno
+Uria, Lord of Searing Flames
+Volcanic Doomfire
+Water Dragon
+
+animations replacing default ones-
+Dark Magician
+Dark Magician Girl
+Elemental HERO Neos
+Number 39: Utopia
+Red-Eyes Black Dragon
+
+**2.0 changes-**
+- Updated banlist to 12/10/2020
+- Changed challenge decks of Akiza and Antimony (will do more next time)
+- Added a new pack into the game with every single card in it (it's in the Vrains section and can unlock it by clearing the very first duel in DM. Did it this way so you can start the game technically with every card available, but you can also entirely ignore this pack and if nothing else, can use it to keep track of how many cards you collected).
+
+- Added animations for these monsters (thanks to nzxth for giving me the tag force videos, also there is a file in the Mirrors section that has no monster animations if you want them all turned off)-
+Ancient Fairy Dragon
+Ancient Gear Golem
+Armed Dragon LV10
+Black Rose Dragon
+Black-Winged Dragon
+Blackwing Armed Wing
+Blue-Eyes White Dragon (Replaced LE's version with Tag Force so he's not green anymore)
+Chevalier de Fleur
+Chimeratech Overdragon
+Cloudian – Eye of the Typhoon
+Cyber Blader
+Cyber End Dragon
+Cyber Twin Dragon
+Dark Necrofear
+Destiny HERO – Plasma
+Dragon Knight Draco-Equiste
+Earthbound Immortal Aslla piscu
+Earthbound Immortal Ccapac Apu
+Earthbound Immortal Ccarayhua
+Earthbound Immortal Cusillu
+Earthbound Immortal Uru
+Earthbound Immortal Wiraqocha Rasca (anime)
+Elemental HERO Bladedge
+Elemental HERO Electrum
+Elemental HERO Flame Wingman
+Elemental HERO Rampart Blaster
+Elemental HERO Shining Flare Wingman
+Exploder Dragonwing
+Goyo Guardian
+Hamon, Lord of Striking Thunder
+Helios Trice Megistus
+Infernity Doom Dragon
+Junk Warrior
+Life Stream Dragon
+Light and Darkness Dragon
+Majestic Red Dragon
+Majestic Star Dragon
+Master of Oz
+Meklord Astro Mekanikle
+Meklord Emperor Granel
+Meklord Emperor Skiel
+Meklord Emperor Wisel
+Ojama King
+Power Tool Dragon
+Rainbow Dragon
+Raviel, Lord of Phantasms
+Red Nova Dragon
+Red-Eyes Darkness Dragon
+Shooting Quasar Dragon
+Shooting Star Dragon
+Spirit of the Pharaoh
+Stardust Dragon
+Steam Gyroid
+T.G. Blade Blaster
+Ultimate Tyranno
+Uria, Lord of Searing Flames
+Vampire Genesis
+Vennominon the King of Poisonous Snakes
+Volcanic Doomfire
+Water Dragon
+
+**Update 1.2- **
+- Updated the banlist to 9/14/2020
+- Bug Fix from previous version
+- fixed the decks of Anubis, Banner, Vagrant, Yugi and Marik
+
+**Original**-
 -Updated the banlist to the newest one, available [Here](https://www.yugioh-card.com/en/limited/)
 I'm sure they will update that soon so I have to fix the damn thing again.
 
