@@ -103,6 +103,16 @@ Elemental HERO Neos
 Number 39: Utopia
 Red-Eyes Black Dragon
 
+Credits-
+nzxth2 for the Tag Force movies
+GreatOldGame for the sprites of Rebecca, Fonda, Sarina and Don Zaloog
+Yami for the sprites of Aigami and Abidos
+Heromonics on Youtube for the fullscreen Duel Links Animations
+DevilByDay for cropping Ojama King and forcing me to use it against my will
+Alanmac95 on Deviantart for most of the card pack sleeves in the shop
+All assets used with permission from the users above
+
+
 **2.0 changes-**
 - Updated banlist to 12/10/2020
 - Changed challenge decks of Akiza and Antimony (will do more next time)
