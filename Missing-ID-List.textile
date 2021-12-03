@@ -1,15 +1,21 @@
 Work in progress page, just a list of ID's of cards that are referenced in the code but not actually in game. 
 
 
+4400 = 0x1130 Steel Scorpion
+4405 = 0x1135 Swordsman from a Distant Land
 4867 = 0x1303 Polymerization?
-5173 = 0x1435 Hot Sauce Bottle
+5173 = 0x1435 Hot Sauce Bottle?
 5174 = 0x1436 Flipping the Table
+5177 = 0x1439 Maiden in Love
+5178 = 0x143A Cupid Kiss
 5179 = 0x143B Defense Maiden
 5181 = 0x143D Illusion Gate
 5182 = 0x143E Amazoness Arena
 5183 = 0x143F Dark Scorpion Retreat
 5184 = 0x1440 Dark Scorpion - Tragedy of Love
+5185 = 0x1441 Archfiend Matador
 5280 = 0x14A0 Spirit Elimination
+6459 = 0x193B 
 6724 = 0x1A44 Gilti-Gearfried the Magical Steel Knight
 7055 = 0x1B8F Shuttleroid
 8764 = 0x223C Crystal Girl
@@ -34,6 +40,8 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 14337 = 0x3801 Superheavy Samurai Scarecrow
 14384 = 0x3830 Ankuriboh
 14431 = 0x385F Flip Frozen
+14432 = 0x3860 Bravedrive ?
+14433 = 0x3861 Rebuildeer
 14435 = 0x3863 Cynet Crosswipe
 14436 = 0x3864 Cynet Cascade
 14438 = 0x3866 Trackblack
@@ -41,6 +49,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 14448 = 0x3870 D/D Ark
 14607 = 0x390F Link Apple
 14608 = 0x3910 Flying Red Carp
+14609 = 0x3911 Shinobi Insect Hagakuremino
 14610 = 0x3912 Two Toads with One Sting
 14627 = 0x3923 Crossout Designator
 14708 = 0x3974 Go! - D/D/D Divine Zero King Rage
@@ -53,16 +62,20 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 14715 = 0x397B Ikelos, the Dream Mirror Mara
 14716 = 0x397C Morpheus, the Dream Mirror White Knight
 14717 = 0x397D Morpheus, the Dream Mirror Black Knight
+14718 = 0x397E Dream Mirror of Joy
+14719 = 0x397F Dream Mirror of Terror
 14720 = 0x3980 Dream Mirror Fantasy
 14722 = 0x3982 Boot-Up Corporal - Command Dynamo
 14723 = 0x3983 Boot-Up Admiral - Destroyer Dynamo
 14724 = 0x3984 Boot-Up Order - Gear Charge
 14725 = 0x3985 Boot-Up Order - Gear Force
 14726 = 0x3986 Powerhold the Moving Battery
+14727 = 0x3987 Brotherhood of the Fire Fist - Ram
 14728 = 0x3988 Brotherhood of the Fire Fist - Elephant
 14729 = 0x3989 Brotherhood of the Fire Fist - Panda
 14730 = 0x398A Brotherhood of the Fire Fist - Eland
 14731 = 0x398B Brotherhood of the Fire Fist - Swan
+14732 = 0x398C Brotherhood of the Fire Fist - Peacock
 14733 = 0x398D Fire Fortress atop Liang Peak
 14734 = 0x398E Fire Formation - Domei
 14735 = 0x398F Fire Formation - Ingen
@@ -70,6 +83,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 14737 = 0x3991 Performapal Miss Director
 14738 = 0x3992 Smoke Mosquito
 14739 = 0x3993 D/D Evil
+14743 = 0x3997 Binary Blader
 14783 = 0x39BF Code Exporter
 14784 = 0x39C0 Brute Enforcer
 14785 = 0x39C1 Salamangreat Blaze Dragon
@@ -86,6 +100,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 14804 = 0x39D4 Gearbreed
 14805 = 0x39D5 Supermagic Sword of Raptinus
 14806 = 0x39D6 Gemini Ablation
+14807 = 0x39D7 Evocator Eveque
 14808 = 0x39D8 Cross Over
 14891 = 0x3A2B Monster Express
 14892 = 0x3A2C Primineral Mandstrong
@@ -148,6 +163,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15001 = 0x3A99 Deep Sea Minstrel
 15002 = 0x3A9A Red Familiar
 15003 = 0x3A9B Crimson Resonator
+15004 = 0x3A9C Lantern Shark
 15005 = 0x3A9D Buzzsaw Shark
 15006 = 0x3A9E Ancient Warriors - Ambitious Cao De
 15007 = 0x3A9F Ancient Warriors - Fearsome Zhang Yuan
@@ -166,6 +182,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15020 = 0x3AAC Union Driver
 15021 = 0x3AAD Malice, Lady of Lament
 15022 = 0x3AAE Ghost Mourner & Moonlit Chill
+15023 = 0x3AAF Animadorned Archosaur
 15024 = 0x3AB0 Goldilocks the Battle Landscaper
 15025 = 0x3AB1 Magical Hound
 15026 = 0x3AB2 Invoked Augoeides
@@ -177,6 +194,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15032 = 0x3AB8 Accesscode Talker
 15033 = 0x3AB9 Proxy F Magician
 15034 = 0x3ABA Splash Mage
+15035 = 0x3ABB Linkross
 15036 = 0x3ABC The Arrival Cyberse @Ignister
 15037 = 0x3ABD Codebreaker Virus Berserker
 15038 = 0x3ABE Codebreaker Virus Swordsman
@@ -191,6 +209,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15047 = 0x3AC7 Deep Sea Aria
 15048 = 0x3AC8 Resonator Command
 15049 = 0x3AC9 Torpedo Takedown
+15050 = 0x3ACA Madolche Salon
 15051 = 0x3ACB Void Apocalypse
 15052 = 0x3ACC Heavy Forward
 15053 = 0x3ACD Witchcrafter Unveiling
@@ -219,6 +238,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15079 = 0x3AE7 Blackbeard, the Plunder Patroll Captain
 15080 = 0x3AE8 Plunder Patroll Shipyarrrd
 15081 = 0x3AE9 Plunder Patroll Booty
+15082 = 0x3AEA Infernoble Knight - Renaud
 15083 = 0x3AEB Diviner of the Herald
 15084 = 0x3AEC Seleglare the Luminous Lunar Dragon
 15085 = 0x3AED Ret-time Reviver Emit-ter
@@ -229,6 +249,7 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15090 = 0x3AF2 Machina Air Raider
 15091 = 0x3AF3 Machina Irradiator
 15092 = 0x3AF4 Machina Redeployment
+15093 = 0x3AF5 Machina Defense Perimeter
 15094 = 0x3AF6 Machina Overdrive
 15095 = 0x3AF7 Machina Possesstorage
 15096 = 0x3AF8 Unauthorized Reactivation
@@ -252,8 +273,10 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15114 = 0x3B0A Erica the Rikka Fairy
 15115 = 0x3B0B Snowdrop the Rikka Fairy
 15116 = 0x3B0C Hellebore the Rikka Fairy
+15117 = 0x3B0D Kanzashi the Rikka Queen
 15118 = 0x3B0E Teardrop the Rikka Queen
 15119 = 0x3B0F Rikka Glamour
+15120 = 0x3B10 Rikka Flurries
 15121 = 0x3B11 Rikka Tranquility
 15122 = 0x3B12 Rikka Sheet
 15123 = 0x3B13 Eldlich the Golden Lord
@@ -271,7 +294,9 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15135 = 0x3B1F Gatchiri @Ignister
 15136 = 0x3B20 Raviel, Lord of Phantasms - Shimmering Scraper
 15137 = 0x3B21 Chaos Core
+15138 = 0x3B22 Dark Beckoning Beast
 15139 = 0x3B23 Chaos Summoning Beast
+15140 = 0x3B24 Cerulean Skyfire
 15141 = 0x3B25 Opening of the Spirit Gates
 15142 = 0x3B26 Hyper Blaze
 15143 = 0x3B27 Awakening of the Sacred Beasts
@@ -296,5 +321,6 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15176 = 0x3B48 Dragon Encounter 
 15179 = 0x3B4B Speedroid Block-n-Roll
 15180 = 0x3B4C Speedroid CarTurbo
+15181 = 0x3B4D D/D Dog
 15232 = 0x3B80 Virtual World Beast - Jiujiu
 15234 = 0x3B82 Virtual World Hime - Nyannyan
