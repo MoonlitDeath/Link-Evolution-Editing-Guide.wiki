@@ -1,12 +1,14 @@
-Welcome to the Link-Evolution-Editing-Guide wiki!
+This is a guide ONLY for Link Evolution, it does not work on the original Legacy of the Duelist game. 
 
-So here I will give a basic guide on how to edit the different files in Link Evolution. Keep in mind that this is written ONLY for Link Evolution. While the files between both games are laid out almost identically, the python scripts posted here to unpack/repack the files as well as some of the tools listed won't work 100% on the first game. You can check the bottom of this page for a link to the tools for the original Legacy as well as the various tools talked about here as well (they are also listed on each page for them as well).
+If you found the guide helpful and want to donate, you can find my kofi here- https://ko-fi.com/moonlitdeath
+
+So here I will give a basic guide on how to edit the different files in Link Evolution. While the files between both games are laid out almost identically, the python scripts posted here to unpack/repack the files as well as some of the tools listed won't work 100% on the first game. You can check the bottom of this page for a link to the tools for the original Legacy as well as the various tools talked about here as well (they are also listed on each page for them as well).
 
 It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. You can find a full list of of the files and folders on this page [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List) and also a directory of pages and what they are for at the bottom of this page. As always if you need help directly the best place to ask or talk about it is in my discord here- 
 
 https://discord.gg/zWMKpRR
 
-
+**Modding Guide**- 
 
 The first thing you will need is to install Python 3.8 [here](https://www.python.org/downloads/release/python-380/). Make sure to add it to PATH on install as well. I personally use the 32 bit version, but you may get memory errors when using it, so use the 64 bit version if you can. Check [this](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/Editing-the-scripts) if you get memory errors or want to extract only certain things and not literally everything. 
 
@@ -63,6 +65,3 @@ Various tools created by nzxth2 to edit data like characters, decks, packs, etc.
 
 https://github.com/pixeltris/Lotd
 Duel starter program created by Pixeltris to enable Tag and Rush duels as well as some other things.
-
-https://github.com/Arefu/Wolf
-Johnathon's tools to unpack the original Legacy's files. You can find info about doing so on his wiki pages.
