@@ -515,4 +515,3 @@ Work in progress page, just a list of ID's of cards that are referenced in the c
 15181 = 0x3B4D D/D Dog
 15232 = 0x3B80 Virtual World Beast - Jiujiu
 15234 = 0x3B82 Virtual World Hime - Nyannyan
-15271 =        Gaia the Magical Knight of Dragons
