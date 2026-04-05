@@ -1,7 +1,5 @@
 This is a guide ONLY for Link Evolution, it does not work on the original Legacy of the Duelist game. 
 
-If you found the guide helpful and want to donate, you can find my kofi here- https://ko-fi.com/moonlitdeath
-
 So here I will give a basic guide on how to edit the different files in Link Evolution. While the files between both games are laid out almost identically, the python scripts posted here to unpack/repack the files as well as some of the tools listed won't work 100% on the first game. You can check the bottom of this page for a link to the tools for the original Legacy as well as the various tools talked about here as well (they are also listed on each page for them as well).
 
 It might seem a bit intimidating to look through stuff at first if you never did this stuff really, but its very simple to change basic things like changing card sleeves or alternate art for cards like some people want to do. You can find a full list of of the files and folders on this page [here](https://github.com/MoonlitDeath/Link-Evolution-Editing-Guide/wiki/File-List) and also a directory of pages and what they are for at the bottom of this page. As always if you need help directly the best place to ask or talk about it is in my discord here- 
